@@ -1,0 +1,178 @@
+@prefix ex: <https://kdu.ac.lk/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://kdu.ac.lk/ontology> a owl:Ontology ;
+    rdfs:label "General Sir John Kotelawala Defence University Student Handbook Ontology" ;
+    rdfs:comment "Ontology for the supplied KDU student handbook and FAQ knowledge." .
+
+### Classes
+
+ex:StudentConcern a owl:Class .
+ex:AcademicConcern a owl:Class ; rdfs:subClassOf ex:StudentConcern .
+ex:WellbeingConcern a owl:Class ; rdfs:subClassOf ex:StudentConcern .
+ex:FinancialConcern a owl:Class ; rdfs:subClassOf ex:StudentConcern .
+ex:AdjustmentConcern a owl:Class ; rdfs:subClassOf ex:StudentConcern .
+ex:Student a owl:Class .
+ex:SupportResource a owl:Class .
+ex:GuidanceDocument a owl:Class ; rdfs:subClassOf ex:SupportResource .
+ex:ReferralService a owl:Class ; rdfs:subClassOf ex:SupportResource .
+
+### Object properties
+
+ex:hasConcern a owl:ObjectProperty ;
+    rdfs:domain ex:Student ;
+    rdfs:range ex:StudentConcern .
+
+ex:supportedBy a owl:ObjectProperty ;
+    rdfs:domain ex:StudentConcern ;
+    rdfs:range ex:SupportResource .
+
+ex:recommendsResource a owl:ObjectProperty ;
+    rdfs:domain ex:StudentConcern ;
+    rdfs:range ex:SupportResource .
+
+ex:requiresReferral a owl:ObjectProperty ;
+    rdfs:domain ex:StudentConcern ;
+    rdfs:range ex:ReferralService .
+
+ex:relatedTo a owl:ObjectProperty ;
+    rdfs:domain ex:StudentConcern ;
+    rdfs:range ex:StudentConcern .
+
+ex:describedIn a owl:ObjectProperty ;
+    rdfs:domain ex:StudentConcern ;
+    rdfs:range ex:GuidanceDocument .
+
+### Datatype properties
+
+ex:concernId a owl:DatatypeProperty ; rdfs:domain ex:StudentConcern ; rdfs:range xsd:string .
+ex:documentId a owl:DatatypeProperty ; rdfs:domain ex:GuidanceDocument ; rdfs:range xsd:string .
+ex:title a owl:DatatypeProperty ; rdfs:range xsd:string .
+ex:description a owl:DatatypeProperty ; rdfs:range xsd:string .
+ex:source a owl:DatatypeProperty ; rdfs:domain ex:GuidanceDocument ; rdfs:range xsd:string .
+ex:applicableConcern a owl:DatatypeProperty ; rdfs:domain ex:GuidanceDocument ; rdfs:range xsd:string .
+ex:eligibility a owl:DatatypeProperty ; rdfs:domain ex:SupportResource ; rdfs:range xsd:string .
+ex:contact a owl:DatatypeProperty ; rdfs:domain ex:ReferralService ; rdfs:range xsd:string .
+ex:availability a owl:DatatypeProperty ; rdfs:domain ex:ReferralService ; rdfs:range xsd:string .
+ex:urgencyLevel a owl:DatatypeProperty ; rdfs:domain ex:ReferralService ; rdfs:range xsd:string .
+
+### KDU student handbook FAQ topics
+
+ex:kdu_identity a ex:StudentConcern ; ex:concernId "kdu_identity" ; rdfs:label "What is KDU and where is it located" ; skos:altLabel "KDU location", "university name", "defence university", "Ratmalana" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_admissions a ex:StudentConcern ; ex:concernId "kdu_admissions" ; rdfs:label "Who can apply to KDU" ; skos:altLabel "student eligibility", "civilian students", "cadet officers", "application eligibility" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_undergraduate a ex:StudentConcern ; ex:concernId "kdu_undergraduate" ; rdfs:label "How to apply for undergraduate programs" ; skos:altLabel "undergraduate application", "application period", "professional courses" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_faculties a ex:StudentConcern ; ex:concernId "kdu_faculties" ; rdfs:label "KDU academic faculties" ; skos:altLabel "program faculties", "Medicine", "Engineering", "Law", "Computing", "Management" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_accommodation a ex:StudentConcern ; ex:concernId "kdu_accommodation" ; rdfs:label "Student accommodation" ; skos:altLabel "hostel", "hostels", "cadet accommodation" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_online_learning a ex:StudentConcern ; ex:concernId "kdu_online_learning" ; rdfs:label "Distance learning and online programs" ; skos:altLabel "online study", "blended learning", "distance education" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_contact a ex:StudentConcern ; ex:concernId "kdu_contact" ; rdfs:label "How to contact KDU" ; skos:altLabel "contact university", "KDU website", "faculty email", "main hotline" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_support a ex:StudentConcern ; ex:concernId "kdu_support" ; rdfs:label "Student support services" ; skos:altLabel "academic counselling", "library", "medical services", "sports", "language labs" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling, ex:service_library, ex:service_medical, ex:service_sports, ex:service_language_lab .
+ex:kdu_international a ex:StudentConcern ; ex:concernId "kdu_international" ; rdfs:label "International student admissions" ; skos:altLabel "international students", "English proficiency", "academic equivalence" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_postgraduate a ex:StudentConcern ; ex:concernId "kdu_postgraduate" ; rdfs:label "Postgraduate programs" ; skos:altLabel "Masters", "MPhil", "PhD", "graduate studies", "strategic studies" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+
+### Academic handbook concerns
+
+ex:exam_stress a ex:StudentConcern, ex:WellbeingConcern, ex:AcademicConcern ;
+    ex:concernId "exam_stress" ;
+    rdfs:label "Exam stress and wellbeing" ;
+    skos:altLabel "exam stress", "stressed about exams", "stress with the exam", "stressed with the exam", "exam anxiety", "what to do for exam stress", "this exam is killing me" ;
+    ex:describedIn ex:doc_general_exam_stress .
+
+ex:exam a ex:StudentConcern, ex:AcademicConcern ;
+    ex:concernId "exam" ;
+    rdfs:label "Examinations" ;
+    skos:altLabel "exam criteria", "end semester exam", "written examination", "pass a course", "pass course", "course pass requirement", "CA WE pass" ;
+    ex:describedIn ex:doc_exams_attendance ;
+    ex:relatedTo ex:attendance .
+
+ex:attendance a ex:StudentConcern, ex:AcademicConcern ;
+    ex:concernId "attendance" ;
+    rdfs:label "Examination attendance requirement" ;
+    skos:altLabel "attendance record", "medical grounds attendance", "80 percent attendance" ;
+    ex:describedIn ex:doc_exams_attendance .
+
+ex:resit a ex:StudentConcern, ex:AcademicConcern ;
+    ex:concernId "resit" ;
+    rdfs:label "Re-sits and supplementary examinations" ;
+    skos:altLabel "re-sitting", "repeat course unit", "supplementary exam", "supplementary exams", "supplementary exams after semester", "semester 3 supplementary" ;
+    ex:describedIn ex:doc_resits_supplementary .
+
+ex:grading a ex:StudentConcern, ex:AcademicConcern ;
+    ex:concernId "grading" ;
+    rdfs:label "Grading and GPA" ;
+    skos:altLabel "grade points", "YGPA", "FGPA", "GPA", "grade is", "grade for marks", "marks to grade", "grade from marks" ;
+    ex:describedIn ex:doc_grading .
+
+ex:degree_classes a ex:StudentConcern, ex:AcademicConcern ;
+    ex:concernId "degree_classes" ;
+    rdfs:label "Degree awards and classes" ;
+    skos:altLabel "first class", "degree class", "graduation criteria", "FGPA" ;
+    ex:describedIn ex:doc_degree_classes .
+
+ex:academic_performance a ex:StudentConcern, ex:AcademicConcern ;
+    ex:concernId "academic_performance" ;
+    rdfs:label "Poor academic performance and discontinuation" ;
+    skos:altLabel "discontinuation", "relegation", "poor performance", "warning", "SGPA below", "SGPA below 2.0", "minimum SGPA", "SGPA warning" ;
+    ex:describedIn ex:doc_discontinuation_performance .
+
+ex:university_contacts a ex:StudentConcern, ex:AdjustmentConcern ;
+    ex:concernId "university_contacts" ;
+    rdfs:label "University contact details" ;
+    skos:altLabel "main university address", "KDU telephone", "KDU email", "Southern Campus" ;
+    ex:describedIn ex:doc_university_contacts .
+
+ex:doc_general_exam_stress a ex:GuidanceDocument ;
+    ex:documentId "general_exam_stress" ; ex:title "Managing exam stress" ;
+    ex:source "General guidance written for this project with AI assistance" ;
+    ex:applicableConcern "exam_stress" .
+
+### Student handbook document
+
+ex:doc_kdu_student_handbook a ex:GuidanceDocument ;
+    ex:documentId "kdu_student_handbook" ;
+    ex:title "KDU Student Handbook FAQ" ;
+    ex:source "Supplied KDU student handbook FAQ" ;
+    ex:description "Source URL: https://kdu.ac.lk/; accessed: 2026-12-29" ;
+    ex:applicableConcern "kdu_identity", "kdu_admissions", "kdu_undergraduate", "kdu_faculties", "kdu_accommodation", "kdu_online_learning", "kdu_contact", "kdu_support", "kdu_international", "kdu_postgraduate" .
+
+ex:doc_degree_classes a ex:GuidanceDocument ;
+    ex:documentId "degree_classes" ; ex:title "Degree and class award criteria" ;
+    ex:source "KDU Faculty of Computing Student Handbook (2022 copy)" ;
+    ex:applicableConcern "degree_classes" .
+
+ex:doc_discontinuation_performance a ex:GuidanceDocument ;
+    ex:documentId "discontinuation_performance" ; ex:title "Discontinuation, poor performance and relegation" ;
+    ex:source "KDU Faculty of Computing Student Handbook (2022 copy)" ;
+    ex:applicableConcern "academic_performance" .
+
+ex:doc_exams_attendance a ex:GuidanceDocument ;
+    ex:documentId "exams_attendance" ; ex:title "Examinations, study duration and attendance" ;
+    ex:source "KDU Faculty of Computing Student Handbook (2022 copy)" ;
+    ex:applicableConcern "exam", "attendance" .
+
+ex:doc_grading a ex:GuidanceDocument ;
+    ex:documentId "grading" ; ex:title "Grading system and GPA" ;
+    ex:source "KDU Faculty of Computing Student Handbook (2022 copy)" ;
+    ex:applicableConcern "grading" .
+
+ex:doc_resits_supplementary a ex:GuidanceDocument ;
+    ex:documentId "resits_supplementary" ; ex:title "Passing a semester, re-sits and supplementary exams" ;
+    ex:source "KDU Faculty of Computing Student Handbook (2022 copy)" ;
+    ex:applicableConcern "resit" .
+
+ex:doc_university_contacts a ex:GuidanceDocument ;
+    ex:documentId "university_contacts" ; ex:title "University contact details" ;
+    ex:source "KDU Faculty of Computing Student Handbook (2022 copy)" ;
+    ex:applicableConcern "university_contacts" .
+
+### KDU student support services
+
+ex:service_academic_counselling a ex:ReferralService ; ex:title "Academic Counseling" ; ex:description "Academic counseling support listed in the KDU student handbook FAQ." .
+ex:service_library a ex:ReferralService ; ex:title "Library" ; ex:description "Library access listed in the KDU student handbook FAQ." .
+ex:service_medical a ex:ReferralService ; ex:title "Medical Services" ; ex:description "Medical services listed in the KDU student handbook FAQ." .
+ex:service_sports a ex:ReferralService ; ex:title "Sports and Recreation" ; ex:description "Sports and recreation support listed in the KDU student handbook FAQ." .
+ex:service_language_lab a ex:ReferralService ; ex:title "Language Labs" ; ex:description "Language lab facilities listed in the KDU student handbook FAQ." .
+ex:service_contact a ex:ReferralService ; ex:title "KDU Contact and Admissions Information" ; ex:description "Use the official KDU website and Contact Us page for current contact details." ; ex:contact "https://kdu.ac.lk/" .

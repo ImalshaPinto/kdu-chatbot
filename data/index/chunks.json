@@ -1,0 +1,242 @@
+{
+  "embedding_model": "nomic-embed-text:latest",
+  "chunks": [
+    {
+      "concerns": [
+        "degree_classes"
+      ],
+      "id": "degree_classes",
+      "title": "Degree and class award criteria",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Degree and class award criteria\nHeadings: Degree and class award criteria 6 Awards and Trophy 6.1.1 Criteria for Awarding Degrees 6.1.2 Criteria for Awarding Classes\n# Degree and class award criteria ## 6 Awards and Trophy ## 6.1.1 Criteria for Awarding Degrees Following criteria are considered for awarding degrees, a) Following the programme in the specified field of study for the minimum stipulated period of time; b) Satisfactory completion of the academic requirements of all semesters of the Degree Programme; c) As stipulated in the respective Degree Programme Curriculum obtaining a minimum of GPA credits and a minimum of NGPA credits d) Fulfilment of the criteria for completing the examinations within the maximum stipulated time period; e) Earning a GPA of not less than 2.00 for the entire degree programme; f) Not having more than 1 D+ or C- grades per semester in the entire programme. A student shall be entitled to the award of the Hons Degree unless he/she has completed the above requirements (a \u2013 f) within four academic years. ## 6.1.2 Criteria for Awarding Classes Awarding of classes shall be determined at the completion of all requirements for graduation within the minimum time period stipulated for the degree programme, except upon approvals granted by the BOM on the recommendation of the BOE for a valid and accepted reasons. The highest eligible Class shall be awarded based on the FGPA as in the following table <!-- PDF page 58 --> Table 13 Criteria for Awarding Classes FGPA Final Result FGPA >= 3.70 First Class 3.30 <= FGPA and FGPA < 3.70 Second Class (Upper Division) 3.00 <= FGPA and FGPA < 3.30 Second Class (Lower Division) 2.00 <= FGPA and FGPA < 3.00 Pass First Class For the award of a First Class, a student shall: For the award of a First Class, a student shall: a. have received a FGPA of not less than 3.70 for the entire Degree Programme. and b.",
+      "headings": [
+        "Degree and class award criteria",
+        "6 Awards and Trophy",
+        "6.1.1 Criteria for Awarding Degrees",
+        "6.1.2 Criteria for Awarding Classes"
+      ],
+      "chunk_id": "degree_classes-001"
+    },
+    {
+      "concerns": [
+        "degree_classes"
+      ],
+      "id": "degree_classes",
+      "title": "Degree and class award criteria",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Degree and class award criteria\nHeadings: 6.1.2 Criteria for Awarding Classes\nPass First Class For the award of a First Class, a student shall: For the award of a First Class, a student shall: a. have received a FGPA of not less than 3.70 for the entire Degree Programme. and b. not have received any failure grade at any time during the entire Degree Programme and c. not have carried over any weak passes for the entire Degree Programme at the time of finalizing the awarding of classes. Second Class (Upper Division) For the award of a Second Class (Upper Division), a student shall: a. have received a FGPA of not less than 3.30 for the entire Degree Programme. and b. not have received more than one failure grades at any time during the entire Degree Programme and c. not have received any failure grade during the semesters 7 and 8 and d. not have carried over any incomplete or failure grades or weak passes for the entire Degree Programme at the time of finalizing the awarding of classes. <!-- PDF page 59 --> Second Class (Lower Division) For the award of a Second Class (Lower Division), a student shall: a. have received a FGPA of not less than 3.00 for the entire Degree Programme. and b. not have received more than two failure grades at any time during the Programme and c. not have received any failure grade during the semesters 7 and 8 and d. not have carried over any incomplete or failure grades for the entire Degree Programme at the time of finalizing the awarding of classes. .",
+      "headings": [
+        "6.1.2 Criteria for Awarding Classes"
+      ],
+      "chunk_id": "degree_classes-002"
+    },
+    {
+      "concerns": [
+        "degree_classes"
+      ],
+      "id": "degree_classes",
+      "title": "Degree and class award criteria",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Degree and class award criteria\nHeadings: 6.1.2 Criteria for Awarding Classes 6.1.3 Merit Awards\nand c. not have received any failure grade during the semesters 7 and 8 and d. not have carried over any incomplete or failure grades for the entire Degree Programme at the time of finalizing the awarding of classes. . ## 6.1.3 Merit Awards Students obtaining the highest GPA in Academic Studies shall be entitled for the respective Awards of merit. Awards to which students may be eligible on the recommendation of relevant authorities and the approval of the Board of Management are: a) Trophy for the Best Graduant in Computer Science. b) Trophy for the Best Graduant in Software Engineering. c) Trophy for the Best Graduant in Computer Engineering. d) Trophy for the Best Graduant in Information Technology. e) Trophy for the Best Graduant in Information Systems. f) Trophy for the Best Overall Performance in Academic Studies Computing Stream.",
+      "headings": [
+        "6.1.2 Criteria for Awarding Classes",
+        "6.1.3 Merit Awards"
+      ],
+      "chunk_id": "degree_classes-003"
+    },
+    {
+      "concerns": [
+        "academic_performance"
+      ],
+      "id": "discontinuation_performance",
+      "title": "Discontinuation, poor performance and relegation",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Discontinuation, poor performance and relegation\nHeadings: Discontinuation, poor performance and relegation 5 Discontinuing A Student 5.1 Discontinuation from the Degree 5.2 Poor Performance of Students 5.3 Relegation\n# Discontinuation, poor performance and relegation ## 5 Discontinuing A Student ## 5.1 Discontinuation from the Degree A student shall be deemed to have discontinued a degree programme at the University under any of the following conditions. a. When a student has been unable to complete the degree programme within the maximum period of sixteen semesters. b. When a student has been determined to be unfit to continue his/her studies at the University by a competent medical board recommended by the University on account of an illness. c. Following punishment for an examination offence in terms of the provisions of the \u201cBylaws pertaining to the conduct of examinations\u201d approved by the BOM. d. When a student has been absent for two continuous semesters without informing the faculty and getting its acceptance. ## 5.2 Poor Performance of Students a. Any student will be allowed to progress through the semester whilst being in the original batch whilst completing low performed academic course units through subsequent examinations during the maximum duration specified in clause Error! Reference source not found. (Faculty of Computing By-Laws. <!-- PDF page 57 --> b. A warning shall be issued to students who have failed to obtain a minimum SGPA of 2.0 at any stage of progression of the degree. ## 5.3 Relegation Procedure for relegation of officer-cadets for poor performance shall be according to the FDSS By-Law",
+      "headings": [
+        "Discontinuation, poor performance and relegation",
+        "5 Discontinuing A Student",
+        "5.1 Discontinuation from the Degree",
+        "5.2 Poor Performance of Students",
+        "5.3 Relegation"
+      ],
+      "chunk_id": "discontinuation_performance-001"
+    },
+    {
+      "concerns": [
+        "exam",
+        "attendance"
+      ],
+      "id": "exams_attendance",
+      "title": "Examinations, study duration and attendance",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Examinations, study duration and attendance\nHeadings: Examinations, study duration and attendance 4 Examinations 4.1 Examination Criteria 4.2 Maximum Allowed Duration of Study 4.3 Attendance\n# Examinations, study duration and attendance ## 4 Examinations ## 4.1 Examination Criteria Each course of the program is assessed independently. The assessment has two components: Continuous Assessment (CA) and End Semester Written Examination (WE). The CA component is generally 30% and the WE component is 70% (The weightage of a component might change based on the nature of the course). The relevant percentages of assessment for a course are incorporated into the curriculum. In order to complete a course, the student has to earn a minimum of 35% of the allocated marks for each component and a total pass mark of 45% \u201cC\u201d grade. The CA component includes laboratory work, tutorials, take home assignments, in class tests, case studies, quizzes, presentations, field visits and mid semester examinations. These are conducted during the semester. ## 4.2 Maximum Allowed Duration of Study Table 11 Maximum Allowed Durations Degree Program Max. No. of years in which a degree can be completed Computer Science 8 Software Engineering 8 Computer Engineering 8 Information Technology 8 Information Systems 8 The BoS (Senate)/ BOM (Council) on the recommendation of the Faculty Board of Faculty of Computing may grant permission to extend the duration of study beyond the maximum period allowed on medical grounds or under exceptional circumstances other than medical grounds on a case by case basis. ## 4.3 Attendance The eligibility requirement to sit an End Semester examination paper in a Course Unit, relevant to the field of study in a particular semester, as a first-time candidate, is an attendance record of not less than 80%. However, an attendance record of not less than 70% may be considered on valid medical grounds and/or due to any other valid reason by the Faculty Board for the purpose of calculating the required attendance.",
+      "headings": [
+        "Examinations, study duration and attendance",
+        "4 Examinations",
+        "4.1 Examination Criteria",
+        "4.2 Maximum Allowed Duration of Study",
+        "4.3 Attendance"
+      ],
+      "chunk_id": "exams_attendance-001"
+    },
+    {
+      "concerns": [
+        "exam_stress"
+      ],
+      "id": "general_exam_stress",
+      "title": "Managing exam stress (general guidance, not KDU policy)",
+      "source": "General guidance written for this project with AI assistance",
+      "type": "GuidanceDocument",
+      "text": "Document: Managing exam stress (general guidance, not KDU policy)\nHeadings: Managing exam stress What can I do if I am stressed about an exam? Looking after yourself Calming down quickly When to get more help\n# Managing exam stress General guidance, not KDU policy. It does not replace a counsellor or doctor. ## What can I do if I am stressed about an exam? Feeling stressed or nervous before an exam is common. Break your revision into small tasks and start with one. Make a simple timetable with short breaks, for example 25 to 50 minutes of study followed by 5 to 10 minutes of rest. Practise with past questions so the exam feels more familiar. ## Looking after yourself Try to sleep at a regular time, eat regular meals, drink water and move your body each day. Staying up all night before an exam usually makes it harder to concentrate and remember. ## Calming down quickly Breathe in slowly for about four seconds and out for about six, and repeat for a few minutes. In the exam, read the whole paper, start with a question you can answer and keep an eye on the time. ## When to get more help Talk to someone you trust, a lecturer or a counsellor if stress lasts for weeks, stops you sleeping or eating, or makes it hard to study. In Sri Lanka you can call 1926 (National Mental Health Helpline) or 1333 (CCCline). If you are in immediate danger, call 1990 for an ambulance or go to the nearest hospital.",
+      "headings": [
+        "Managing exam stress",
+        "What can I do if I am stressed about an exam?",
+        "Looking after yourself",
+        "Calming down quickly",
+        "When to get more help"
+      ],
+      "chunk_id": "general_exam_stress-001"
+    },
+    {
+      "concerns": [
+        "grading"
+      ],
+      "id": "grading",
+      "title": "Grading system and GPA",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Grading system and GPA\nHeadings: Grading system and GPA 4.4 Grading System\n# Grading system and GPA ## 4.4 Grading System There are two categories of Academic Credits: GPA (Grade Point Average) and NGPA (Non-Grade Point Average). Each course in the curriculum is assigned with a credit value and its category. Only the GPA credits are considered when calculating SGPA (Semester Grade Point Average), YGPA (Year Grade Point Average) and FGPA (Final Grade Point Average). Military courses offered to the military students are assigned with a credit value of a third category, called MGPA (Military Grade Point Average). Both GPA and MGPA credits are considered when calculating the SGPA, YGPA and FGPA of military students. A prescribed minimum MGPA credits, over and above the Academic Credits, must be earned by a military student to qualify for graduation. The following table describes the grade point values (GPV) dedicated for each grade. Table 12: Details of Grades and GPVs Final Marks Grade GPV 85 \u2013 100 A+ 4.20 75 \u2013 84 A 4.00 70 \u2013 74 A- 3.70 65 \u2013 69 B+ 3.30 60 \u2013 64 B 3.00 55 \u2013 59 B- 2.70 50 \u2013 54 C+ 2.30 45 \u2013 49 C 2.00 40 \u2013 44 C- 1.70 35 \u2013 39 D+ 1.30 ES <35 Ie 0.00 CA < 35 Ia 0.00 PBCA <35% Ia 0.00 Both ES & CA < 35 Ib 0.00 Not eligible Ne 0.00 Absent Ab 0.00 Excused Ex Ab = Absent for a course unit Ex = Excused on a valid reason Pass Marks and Grades The details of the grades and Grade Point Value (GPV) corresponding range of marks are described in the above table. Grading for MGPA courses are decided by the senate, <!-- PDF page 55 --> considering the raw marks submitted by Military Training Academies and the pass mark of the respective Academies of the",
+      "headings": [
+        "Grading system and GPA",
+        "4.4 Grading System"
+      ],
+      "chunk_id": "grading-001"
+    },
+    {
+      "concerns": [
+        "grading"
+      ],
+      "id": "grading",
+      "title": "Grading system and GPA",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Grading system and GPA\nHeadings: 4.4 Grading System\nmarks are described in the above table. Grading for MGPA courses are decided by the senate, <!-- PDF page 55 --> considering the raw marks submitted by Military Training Academies and the pass mark of the respective Academies of the Army, Navy and Air Force. The semester Grade Point Average (SGPA) is calculated from GPV earned for individual courses in a semester as per the following formula, \u2211[GradePoint scored for Course Unit \u00d7 Credit value of Course Unit] SGPA = Cumulative credit value of all GPA Course Units of the Semester For the further information of YGPA and FGPA, refer the section 3.7 of the Faculty of Computing By-Laws.",
+      "headings": [
+        "4.4 Grading System"
+      ],
+      "chunk_id": "grading-002"
+    },
+    {
+      "concerns": [
+        "resit"
+      ],
+      "id": "resits_supplementary",
+      "title": "Passing a semester, re-sits and supplementary exams",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Passing a semester, re-sits and supplementary exams\nHeadings: Passing a semester, re-sits and supplementary exams 4.5 Criteria for Completing a Semester 4.5.1 Passing a Semester 4.5.2 Re-sitting a Course Unit\n# Passing a semester, re-sits and supplementary exams ## 4.5 Criteria for Completing a Semester ## 4.5.1 Passing a Semester A student shall satisfy the following minimum requirements to successfully complete a semester: a. obtain a \u201cC\u201d grade or above for all Course Units, other than as specified in Faculty of Computing By-Laws. b, b. obtain not more than one \u201cD+\u201d or \u201cC-\u201c grade for a GPA Course Unit per semester subject. c. have no Failure grades or \u201cEx\u201d for any of the course units in the relevant semester. ## 4.5.2 Re-sitting a Course Unit a. Re-sitting a Course Unit for which an Excuse has been granted would be on the same basis as a normal first attempt candidate. b. A charge shall be levied by the registry as approved by the BOM, for re-sitting a course unit. c. All the Course Units having grade \u201cIe\u201d shall be completed by re-sitting the ES component. d. All the Course Units having grade \u201cIa\u201d shall be completed by re-sitting the CA/PBCA component. e. All the Course Units having grade \u201cIb\u201d shall be completed by re-sitting the both ES and CA/PBCA component. f. The earned CA mark in the first attempt would be carried over when re-sitting of the ES component. <!-- PDF page 56 --> g. All NGPA Course Units having a grade less than \u2018C\u2018 shall have to be repeated to obtain a pass grade. h. All GPA Course Units having a grade less than \u2018C\u2019, except those \u201cweak passes\u201d permitted under section Error! Reference source not found. ( Faculty of Computing By-Laws), shall be repeated to obtain a pass grade. i. Any NGPA Course Unit having a grade \u2018C \u2018or higher may be repeated if desirous of upgrading the given grade. j. Any GPA Course Unit with a permitted \u201cWeak",
+      "headings": [
+        "Passing a semester, re-sits and supplementary exams",
+        "4.5 Criteria for Completing a Semester",
+        "4.5.1 Passing a Semester",
+        "4.5.2 Re-sitting a Course Unit"
+      ],
+      "chunk_id": "resits_supplementary-001"
+    },
+    {
+      "concerns": [
+        "resit"
+      ],
+      "id": "resits_supplementary",
+      "title": "Passing a semester, re-sits and supplementary exams",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: Passing a semester, re-sits and supplementary exams\nHeadings: 4.5.2 Re-sitting a Course Unit 4.5.3 Supplementary Examinations\nComputing By-Laws), shall be repeated to obtain a pass grade. i. Any NGPA Course Unit having a grade \u2018C \u2018or higher may be repeated if desirous of upgrading the given grade. j. Any GPA Course Unit with a permitted \u201cWeak Pass\u201d may be repeated if desirous of upgrading the given grade up to a maximum of grade \u2018C\u2019. ## 4.5.3 Supplementary Examinations a. Supplementary Examinations will not be held following the Semesters 1 to 6. b. To allow students to graduate without delay, a supplementary examination may be held at end of the 7th and 8th Semester to permit students to complete all incomplete Course Units in 7th and 8th Semesters.",
+      "headings": [
+        "4.5.2 Re-sitting a Course Unit",
+        "4.5.3 Supplementary Examinations"
+      ],
+      "chunk_id": "resits_supplementary-002"
+    },
+    {
+      "concerns": [
+        "kdu_identity",
+        "kdu_admissions",
+        "kdu_undergraduate",
+        "kdu_faculties",
+        "kdu_accommodation",
+        "kdu_online_learning",
+        "kdu_contact",
+        "kdu_support",
+        "kdu_international",
+        "kdu_postgraduate"
+      ],
+      "id": "kdu_student_handbook",
+      "title": "KDU Student Handbook FAQ",
+      "source": "Supplied KDU student handbook FAQ",
+      "url": "https://kdu.ac.lk/",
+      "accessed": "2026-12-29",
+      "type": "student_handbook",
+      "text": "Document: KDU Student Handbook FAQ\nHeadings: KDU Student Handbook FAQ What is KDU and where is it located? Who can apply to KDU? How can I apply for undergraduate programs? What academic faculties are available at KDU? Is accommodation available for students? Does KDU offer distance learning or online programs? How can I contact the university for inquiries? What support services are available for students? Are international students accepted at KDU?\n# KDU Student Handbook FAQ ## What is KDU and where is it located? General Sir John Kotelawala Defence University (KDU) is Sri Lanka's only defence university offering both military and civilian academic programs. It is located in Ratmalana, with multiple faculties across Sri Lanka. ## Who can apply to KDU? KDU admits both civilian and cadet officer students. Local and international students are eligible to apply for selected undergraduate and postgraduate programs. ## How can I apply for undergraduate programs? You can apply through the KDU website during open application periods for undergraduate, postgraduate and professional courses. ## What academic faculties are available at KDU? KDU offers programs under several faculties including Medicine, Engineering, Law, Computing, Defence Studies, Management, Allied Health Sciences, Built Environment and Spatial Sciences and Graduate Studies. ## Is accommodation available for students? Yes, hostel facilities are provided for cadet students. ## Does KDU offer distance learning or online programs? Yes, KDU offers selected online and blended-learning programs, especially under the Faculty of Graduate Studies and Continuing Education. ## How can I contact the university for inquiries? Use the contact forms on the KDU website, email specific faculties, or call the university's main hotline listed on the Contact Us page. Official website: https://kdu.ac.lk/ ## What support services are available for students? KDU offers academic counseling, library access, medical services, sports and recreation, and language labs, among other student support facilities. ## Are international students accepted at KDU? Yes, KDU welcomes international students to selected undergraduate and postgraduate programs. English proficiency and academic equivalence are required.",
+      "headings": [
+        "KDU Student Handbook FAQ",
+        "What is KDU and where is it located?",
+        "Who can apply to KDU?",
+        "How can I apply for undergraduate programs?",
+        "What academic faculties are available at KDU?",
+        "Is accommodation available for students?",
+        "Does KDU offer distance learning or online programs?",
+        "How can I contact the university for inquiries?",
+        "What support services are available for students?",
+        "Are international students accepted at KDU?"
+      ],
+      "chunk_id": "kdu_student_handbook-001"
+    },
+    {
+      "concerns": [
+        "kdu_identity",
+        "kdu_admissions",
+        "kdu_undergraduate",
+        "kdu_faculties",
+        "kdu_accommodation",
+        "kdu_online_learning",
+        "kdu_contact",
+        "kdu_support",
+        "kdu_international",
+        "kdu_postgraduate"
+      ],
+      "id": "kdu_student_handbook",
+      "title": "KDU Student Handbook FAQ",
+      "source": "Supplied KDU student handbook FAQ",
+      "url": "https://kdu.ac.lk/",
+      "accessed": "2026-12-29",
+      "type": "student_handbook",
+      "text": "Document: KDU Student Handbook FAQ\nHeadings: Are international students accepted at KDU? Is there a postgraduate program at KDU?\nlibrary access, medical services, sports and recreation, and language labs, among other student support facilities. ## Are international students accepted at KDU? Yes, KDU welcomes international students to selected undergraduate and postgraduate programs. English proficiency and academic equivalence are required. ## Is there a postgraduate program at KDU? Yes. The Faculty of Graduate Studies offers Masters, MPhil, and PhD programs in a variety of disciplines, including strategic studies, law, management, and engineering.",
+      "headings": [
+        "Are international students accepted at KDU?",
+        "Is there a postgraduate program at KDU?"
+      ],
+      "chunk_id": "kdu_student_handbook-002"
+    },
+    {
+      "concerns": [
+        "university_contacts"
+      ],
+      "id": "university_contacts",
+      "title": "University contact details",
+      "source": "KDU Faculty of Computing Student Handbook (2022 copy)",
+      "type": "GuidanceDocument",
+      "text": "Document: University contact details\nHeadings: University contact details 8.3 University Contact Details\n# University contact details <!-- PDF page 90 --> ## 8.3 University Contact Details General Sir John Kotelawala Defence University Kandawala Road, Ratmalana, Sri Lanka. Tel: +9411 2 635268 Email: kdudefence@kdu.ac.lk <!-- PDF page 91 --> Southern Campus, General Sir John Kotelawala Defence University, Edison Hill, Nugegalayaya, Sewanagala. Kiribbanwewa, Sooriyawewa Rd, Sri Lanka Tel: 047 2030800 047 3620812 Email: Southerncampus@kdu.ac.lk",
+      "headings": [
+        "University contact details",
+        "8.3 University Contact Details"
+      ],
+      "chunk_id": "university_contacts-001"
+    }
+  ]
+}
