@@ -1,5 +1,7 @@
 """System rules and prompt construction for the counselling chatbot."""
 
+import re
+
 from src.retriever import rank_chunks
 
 
@@ -14,10 +16,31 @@ If the evidence contains multiple conditions for passing or an exam, list all re
 Use the exact unit and context from the evidence, and quote a table row only when it answers the question.
 Do not invent dates, services, eligibility rules, contacts, or other details.
 If the evidence does not support an answer, say that reliable information was not found.
+The student may describe a situation instead of asking directly. Explain every supplied rule that applies to it, including exceptions such as medical grounds.
+1926, 1333 and 1990 are Sri Lankan national services, not KDU services. Never call them university services.
 Label general advice separately from information from university documents.
 Keep the answer friendly, concise, and practical.
 Safety answers must not include extra crisis advice or pretend to assess danger.
 """
+
+
+GRADE_ROW = re.compile(r"(\d{2})\s*[–-]\s*(\d{2,3})\s+([A-D][+-]?)(?![\w+-])\s+(\d\.\d{2})")
+
+
+def grade_lookup(message: str, chunks: list[dict[str, object]]) -> str:
+    """Find the table row for a mark in the question, so the model need not do it."""
+    asked = re.search(r"\b(\d{1,3})\s*marks?\b|\bmarks?\s+(?:of\s+)?(\d{1,3})\b", message.lower())
+    if not asked:
+        return ""
+    mark = int(asked.group(1) or asked.group(2))
+    for chunk in chunks:
+        for low, high, grade, points in GRADE_ROW.findall(str(chunk.get("text", ""))):
+            if int(low) <= mark <= int(high):
+                return (
+                    f"TABLE LOOKUP: {mark} marks is in the range {low}-{high}, so the grade is "
+                    f"{grade} and the grade point value is {points}. State the grade first."
+                )
+    return ""
 
 
 def build_prompt(
@@ -40,12 +63,14 @@ def build_prompt(
     else:
         chunk_text = "No retrieved chunks."
 
+    lookup = grade_lookup(message, chunks)
     facts_text = "\n".join(f"- {fact}" for fact in ontology_facts) or "- None"
     return (
         f"SYSTEM:\n{SYSTEM_PROMPT}\n\n"
         f"ONTOLOGY FACTS:\n{facts_text}\n\n"
         f"UNIVERSITY DOCUMENTS:\n{chunk_text}\n\n"
         f"CHAT HISTORY:\n{history_text or 'None'}\n\n"
+        f"{lookup}\n\n"
         f"USER QUESTION:\n{message}\n\n"
         "ANSWER:"
     )
