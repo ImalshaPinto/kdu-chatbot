@@ -10,7 +10,7 @@ st.set_page_config(page_title="General Sir John Kotelawala Defence University Co
 
 st.title("General Sir John Kotelawala Defence University Counselling Support")
 st.caption(
-    "This assistant answers from a supplied KDU student handbook FAQ. It is not a diagnosis or therapy service. "
+    "This assistant answers from KDU student handbook and FAQ extracts and labelled general guidance. It is not a diagnosis or therapy service. "
     "Everything runs locally. Chat history is kept only for this session and is not saved to disk."
 )
 

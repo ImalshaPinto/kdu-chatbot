@@ -16,6 +16,24 @@ def test_direct_crisis_stops_before_retrieval_or_generation() -> None:
     assert result.trace["final_prompt"] == ""
 
 
+def test_ontology_off_has_no_concepts_facts_expansion_or_routing() -> None:
+    """OFF mode uses embedding retrieval and has no ontology trace fields."""
+    result = run_pipeline("I am ill and have missed classes", ontology_enabled=False)
+
+    assert result.trace["detected_concepts"] == []
+    assert result.trace["ontology_facts"] == []
+    assert result.trace["ontology_expanded_document_ids"] == []
+    assert result.trace["referral_decision"] is False
+
+
+def test_ontology_on_expands_exam_stress_to_attendance() -> None:
+    """ON mode links missed classes to the attendance rule."""
+    result = run_pipeline("I am ill and have missed classes", ontology_enabled=True)
+
+    assert result.trace["detected_concepts"][0]["concern_id"] == "attendance"
+    assert "exams_attendance" in result.trace["ontology_expanded_document_ids"]
+
+
 def test_vague_results_question_asks_for_clarification() -> None:
     """A vague results question produces a clarifying question without sources."""
     result = run_pipeline("I have a problem with my results")

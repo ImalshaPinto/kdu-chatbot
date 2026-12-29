@@ -57,28 +57,97 @@ def get_document_concerns(graph: Graph, document_id: str) -> list[str]:
     return [str(row[0]) for row in rows]
 
 
+STOP_WORDS = {
+    "a", "about", "am", "an", "and", "are", "at", "be", "can", "do", "does", "for",
+    "from", "how", "i", "if", "in", "is", "it", "me", "my", "of", "on", "the", "this",
+    "to", "up", "what", "when", "where", "who", "with", "you",
+}
+
+
+def _terms(text: str) -> list[str]:
+    """Lower-case, split into words, drop filler words and simple plurals."""
+    words = []
+    for word in re.findall(r"[a-z0-9]+", text.lower()):
+        if word in STOP_WORDS:
+            continue
+        if word.endswith("ies") and len(word) > 4:
+            word = word[:-3] + "y"
+        elif word.endswith("s") and len(word) > 3:
+            word = word[:-1]
+        words.append(word)
+    return words
+
+
 def map_concerns(graph: Graph, query: str) -> list[dict[str, str]]:
-    """Match query words to concern labels and SKOS alternative labels."""
-    normalized = re.sub(r"[^a-z0-9]+", " ", query.lower()).strip()
-    words = set(normalized.split())
+    """Match a concern only when ALL words of one of its labels are in the query."""
+    words = set(_terms(query))
     matches: list[dict[str, str]] = []
     for concern in graph.subjects(RDF.type, EX.StudentConcern):
         concern_id = str(graph.value(concern, EX.concernId) or "")
-        label_values = [str(graph.value(concern, RDFS.label) or "")]
-        label_values.extend(str(value) for value in graph.objects(concern, SKOS.altLabel))
-        labels = [re.sub(r"[^a-z0-9]+", " ", value.lower()).strip() for value in label_values]
-        label_words = set(" ".join(labels).split())
-        score = len(words & label_words) / max(len(words), 1)
-        if normalized in labels:
-            score = max(score, 1.0)
-        if any(label in normalized and len(label) >= 4 for label in labels):
-            score = max(score, 1.0)
-        if any(normalized.startswith(label) or label.startswith(normalized) for label in labels if len(label) >= 8):
-            score = max(score, 0.9)
-        if score > 0:
-            matches.append({"concern_id": concern_id, "label": label_values[0], "score": f"{score:.3f}"})
-    matches.sort(key=lambda item: float(item["score"]), reverse=True)
+        label = str(graph.value(concern, RDFS.label) or "")
+        phrases = [label] + [str(value) for value in graph.objects(concern, SKOS.altLabel)]
+        hits = [phrase for phrase in phrases if _terms(phrase) and set(_terms(phrase)) <= words]
+        if hits:
+            # A longer matching phrase is more specific, so it ranks higher.
+            best = max(hits, key=lambda phrase: len(set(_terms(phrase))))
+            score = len(set(_terms(best))) / max(len(words), 1)
+            matches.append({
+                "concern_id": concern_id,
+                "label": label,
+                "matched_phrase": best,
+                "score": f"{score:.3f}",
+            })
+    matches.sort(key=lambda item: (-float(item["score"]), item["concern_id"]))
     return matches[:3]
+
+
+def get_recommended_helplines(graph: Graph, concern_ids: list[str]) -> list[str]:
+    """Return national helplines linked to the concerns by recommendsResource."""
+    lines: set[str] = set()
+    for concern_id in concern_ids:
+        for service in graph.objects(EX[concern_id], EX.recommendsResource):
+            contact = graph.value(service, EX.contact)
+            title = graph.value(service, EX.title)
+            if contact and title:
+                lines.add(f"{contact} ({title})")
+    return sorted(lines)
+
+
+def get_related_document_ids(graph: Graph, concern_ids: list[str]) -> list[str]:
+    """Follow describedIn and relatedTo to collect linked handbook document IDs."""
+    document_ids: set[str] = set()
+    visited_concerns: set[str] = set()
+    pending = list(concern_ids)
+
+    while pending:
+        concern_id = pending.pop()
+        if concern_id in visited_concerns:
+            continue
+        visited_concerns.add(concern_id)
+
+        concern_rows = graph.query(
+            """
+            PREFIX ex: <https://kdu.ac.lk/ontology#>
+            SELECT ?concern
+            WHERE {
+                ?concern ex:concernId ?stored_concern_id .
+                FILTER (STR(?stored_concern_id) = STR(?requested_concern_id))
+            }
+            """,
+            initBindings={"requested_concern_id": Literal(concern_id)},
+        )
+        for row in concern_rows:
+            concern = row[0]
+            for document in graph.objects(concern, EX.describedIn):
+                document_id = graph.value(document, EX.documentId)
+                if document_id:
+                    document_ids.add(str(document_id))
+            for related in graph.objects(concern, EX.relatedTo):
+                related_id = graph.value(related, EX.concernId)
+                if related_id:
+                    pending.append(str(related_id))
+
+    return sorted(document_ids)
 
 
 def get_ontology_facts(graph: Graph, concern_ids: list[str]) -> list[str]:

@@ -31,4 +31,4 @@ classDiagram
 
 Each concern has a stable `concernId`, a human-readable label, and one or more `skos:altLabel` values. Each guide is represented as a `GuidanceDocument` with a stable `documentId` and `applicableConcern` value. The ontology links the concern back to the corresponding document with `describedIn`, which is checked by the tests.
 
-The crisis concern relationship can require a referral service. The pipeline uses this relationship to bypass normal generation and return the fixed safety response.
+`requiresReferral` routes a crisis concern to the fixed safety response. `recommendsResource` adds national helplines (not KDU services) to stress answers. `relatedTo` pulls in linked rules, for example attendance for examinations, and grading for degree classes.

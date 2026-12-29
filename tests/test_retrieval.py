@@ -84,15 +84,6 @@ def test_reported_document_queries_route_to_expected_source() -> None:
         assert results[0]["id"] == expected_document
 
 
-def test_ambiguous_results_question_gets_no_source_first() -> None:
-    """A vague results question asks for clarification instead of filtering evidence."""
-    from src.ontology import load_ontology, map_concerns
-
-    matches = map_concerns(load_ontology(), "I have a problem with my results")
-    assert len(matches) >= 2
-    assert float(matches[0]["score"]) < 0.25
-
-
 def test_faq_front_matter_has_url_and_access_date() -> None:
     """The real FAQ source records its URL and local access date."""
     text = (DOCS_DIR / "student_handbook.md").read_text(encoding="utf-8")
@@ -121,6 +112,27 @@ def test_reported_queries_final_prompts_include_filtered_source_chunks() -> None
         assert "UNIVERSITY DOCUMENTS:" in prompt
         assert chunks[0]["chunk_id"] in prompt
         assert query in prompt
+
+
+def test_document_boost_changes_ranking_without_excluding_chunks() -> None:
+    """Ontology document boosts rank a linked document but keep all candidates."""
+    embeddings = np.array([[0.0, 1.0], [1.0, 0.0], [0.8, 0.6]], dtype=np.float32)
+    chunks = [
+        {"id": "general_exam_stress", "concerns": ["exam_stress"]},
+        {"id": "exams_attendance", "concerns": ["attendance"]},
+        {"id": "other", "concerns": []},
+    ]
+
+    results = rank_chunks(
+        np.array([1.0, 0.0], dtype=np.float32),
+        embeddings,
+        chunks,
+        top_k=3,
+        boost_document_ids={"exams_attendance"},
+    )
+
+    assert len(results) == 3
+    assert results[0]["id"] == "exams_attendance"
 
 
 def test_rank_chunks_sorts_by_cosine_and_filters_concern() -> None:

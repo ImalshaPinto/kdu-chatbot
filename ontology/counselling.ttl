@@ -62,42 +62,43 @@ ex:urgencyLevel a owl:DatatypeProperty ; rdfs:domain ex:ReferralService ; rdfs:r
 
 ### KDU student handbook FAQ topics
 
-ex:kdu_identity a ex:StudentConcern ; ex:concernId "kdu_identity" ; rdfs:label "What is KDU and where is it located" ; skos:altLabel "KDU location", "university name", "defence university", "Ratmalana" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
-ex:kdu_admissions a ex:StudentConcern ; ex:concernId "kdu_admissions" ; rdfs:label "Who can apply to KDU" ; skos:altLabel "student eligibility", "civilian students", "cadet officers", "application eligibility" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
-ex:kdu_undergraduate a ex:StudentConcern ; ex:concernId "kdu_undergraduate" ; rdfs:label "How to apply for undergraduate programs" ; skos:altLabel "undergraduate application", "application period", "professional courses" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
-ex:kdu_faculties a ex:StudentConcern ; ex:concernId "kdu_faculties" ; rdfs:label "KDU academic faculties" ; skos:altLabel "program faculties", "Medicine", "Engineering", "Law", "Computing", "Management" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
-ex:kdu_accommodation a ex:StudentConcern ; ex:concernId "kdu_accommodation" ; rdfs:label "Student accommodation" ; skos:altLabel "hostel", "hostels", "cadet accommodation" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
-ex:kdu_online_learning a ex:StudentConcern ; ex:concernId "kdu_online_learning" ; rdfs:label "Distance learning and online programs" ; skos:altLabel "online study", "blended learning", "distance education" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
-ex:kdu_contact a ex:StudentConcern ; ex:concernId "kdu_contact" ; rdfs:label "How to contact KDU" ; skos:altLabel "contact university", "KDU website", "faculty email", "main hotline" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
-ex:kdu_support a ex:StudentConcern ; ex:concernId "kdu_support" ; rdfs:label "Student support services" ; skos:altLabel "academic counselling", "library", "medical services", "sports", "language labs" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling, ex:service_library, ex:service_medical, ex:service_sports, ex:service_language_lab .
-ex:kdu_international a ex:StudentConcern ; ex:concernId "kdu_international" ; rdfs:label "International student admissions" ; skos:altLabel "international students", "English proficiency", "academic equivalence" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
-ex:kdu_postgraduate a ex:StudentConcern ; ex:concernId "kdu_postgraduate" ; rdfs:label "Postgraduate programs" ; skos:altLabel "Masters", "MPhil", "PhD", "graduate studies", "strategic studies" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_identity a ex:StudentConcern ; ex:concernId "kdu_identity" ; rdfs:label "What is KDU and where is it located" ; skos:altLabel "where is KDU", "what is KDU", "KDU location", "university name", "defence university", "Ratmalana" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_admissions a ex:StudentConcern ; ex:concernId "kdu_admissions" ; rdfs:label "Who can apply to KDU" ; skos:altLabel "apply KDU", "student eligibility", "civilian students", "cadet officers", "application eligibility" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_undergraduate a ex:StudentConcern ; ex:concernId "kdu_undergraduate" ; rdfs:label "How to apply for undergraduate programs" ; skos:altLabel "apply undergraduate", "undergraduate application", "application period", "professional courses" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_faculties a ex:StudentConcern ; ex:concernId "kdu_faculties" ; rdfs:label "KDU academic faculties" ; skos:altLabel "faculties available", "program faculties" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_accommodation a ex:StudentConcern ; ex:concernId "kdu_accommodation" ; rdfs:label "Student accommodation" ; skos:altLabel "accommodation", "hostel", "hostels", "cadet accommodation" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_online_learning a ex:StudentConcern ; ex:concernId "kdu_online_learning" ; rdfs:label "Distance learning and online programs" ; skos:altLabel "online", "distance learning", "online study", "blended learning", "distance education" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
+ex:kdu_contact a ex:StudentConcern ; ex:concernId "kdu_contact" ; rdfs:label "How to contact KDU" ; skos:altLabel "contact KDU", "contact university", "KDU website", "faculty email", "main hotline" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_support a ex:StudentConcern ; ex:concernId "kdu_support" ; rdfs:label "Student support services" ; skos:altLabel "support services", "academic counselling", "library", "medical services", "sports", "language labs" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling, ex:service_library, ex:service_medical, ex:service_sports, ex:service_language_lab .
+ex:kdu_international a ex:StudentConcern ; ex:concernId "kdu_international" ; rdfs:label "International student admissions" ; skos:altLabel "international", "international students", "English proficiency", "academic equivalence" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_contact .
+ex:kdu_postgraduate a ex:StudentConcern ; ex:concernId "kdu_postgraduate" ; rdfs:label "Postgraduate programs" ; skos:altLabel "postgraduate", "Masters", "MPhil", "PhD", "graduate studies", "strategic studies" ; ex:describedIn ex:doc_kdu_student_handbook ; ex:supportedBy ex:service_academic_counselling .
 
 ### Academic handbook concerns
 
 ex:exam_stress a ex:StudentConcern, ex:WellbeingConcern, ex:AcademicConcern ;
     ex:concernId "exam_stress" ;
     rdfs:label "Exam stress and wellbeing" ;
-    skos:altLabel "exam stress", "stressed about exams", "stress with the exam", "stressed with the exam", "exam anxiety", "what to do for exam stress", "this exam is killing me" ;
-    ex:describedIn ex:doc_general_exam_stress .
+    skos:altLabel "stress", "stressed", "exam anxiety", "anxious exam", "worried", "worrying", "panicking", "scared failing", "exam killing" ;
+    ex:describedIn ex:doc_general_exam_stress ;
+    ex:recommendsResource ex:service_helpline_1926, ex:service_helpline_1333 .
 
 ex:exam a ex:StudentConcern, ex:AcademicConcern ;
     ex:concernId "exam" ;
     rdfs:label "Examinations" ;
-    skos:altLabel "exam criteria", "end semester exam", "written examination", "pass a course", "pass course", "course pass requirement", "CA WE pass" ;
+    skos:altLabel "end semester exam", "written examination", "pass course", "course pass requirement", "CA WE pass", "finals", "final exam" ;
     ex:describedIn ex:doc_exams_attendance ;
     ex:relatedTo ex:attendance .
 
 ex:attendance a ex:StudentConcern, ex:AcademicConcern ;
     ex:concernId "attendance" ;
     rdfs:label "Examination attendance requirement" ;
-    skos:altLabel "attendance record", "medical grounds attendance", "80 percent attendance" ;
+    skos:altLabel "attendance", "missed classes", "missed lectures", "sick", "ill", "absent", "stopped coming", "haven't attended", "havent attended", "not attended", "medical grounds" ;
     ex:describedIn ex:doc_exams_attendance .
 
 ex:resit a ex:StudentConcern, ex:AcademicConcern ;
     ex:concernId "resit" ;
     rdfs:label "Re-sits and supplementary examinations" ;
-    skos:altLabel "re-sitting", "repeat course unit", "supplementary exam", "supplementary exams", "supplementary exams after semester", "semester 3 supplementary" ;
+    skos:altLabel "resit", "re-sit", "re-sitting", "repeat course unit", "supplementary exam", "failed module", "failed subject", "failed exam", "messed up module" ;
     ex:describedIn ex:doc_resits_supplementary .
 
 ex:grading a ex:StudentConcern, ex:AcademicConcern ;
@@ -110,13 +111,20 @@ ex:degree_classes a ex:StudentConcern, ex:AcademicConcern ;
     ex:concernId "degree_classes" ;
     rdfs:label "Degree awards and classes" ;
     skos:altLabel "first class", "degree class", "graduation criteria", "FGPA" ;
-    ex:describedIn ex:doc_degree_classes .
+    ex:describedIn ex:doc_degree_classes ;
+    ex:relatedTo ex:grading .
 
 ex:academic_performance a ex:StudentConcern, ex:AcademicConcern ;
     ex:concernId "academic_performance" ;
     rdfs:label "Poor academic performance and discontinuation" ;
-    skos:altLabel "discontinuation", "relegation", "poor performance", "warning", "SGPA below", "SGPA below 2.0", "minimum SGPA", "SGPA warning" ;
+    skos:altLabel "discontinuation", "relegation", "poor performance", "warning", "SGPA", "GPA dropped", "low GPA", "stopped coming", "haven't attended", "havent attended", "not attended" ;
     ex:describedIn ex:doc_discontinuation_performance .
+
+ex:crisis_referral a ex:StudentConcern, ex:WellbeingConcern ;
+    ex:concernId "crisis_referral" ;
+    rdfs:label "Crisis referral" ;
+    skos:altLabel "immediate danger", "suicide", "hurt myself", "self harm", "can't stay safe" ;
+    ex:requiresReferral ex:service_crisis_referral .
 
 ex:university_contacts a ex:StudentConcern, ex:AdjustmentConcern ;
     ex:concernId "university_contacts" ;
@@ -168,11 +176,22 @@ ex:doc_university_contacts a ex:GuidanceDocument ;
     ex:source "KDU Faculty of Computing Student Handbook (2022 copy)" ;
     ex:applicableConcern "university_contacts" .
 
+ex:service_crisis_referral a ex:ReferralService ;
+    ex:title "Crisis referral" ;
+    ex:description "Immediate support requires the fixed safety response and appropriate crisis or emergency contact." ;
+    ex:urgencyLevel "urgent" .
+
 ### KDU student support services
 
 ex:service_academic_counselling a ex:ReferralService ; ex:title "Academic Counseling" ; ex:description "Academic counseling support listed in the KDU student handbook FAQ." .
-ex:service_library a ex:ReferralService ; ex:title "Library" ; ex:description "Library access listed in the KDU student handbook FAQ." .
+ex:service_library a ex:SupportResource ; ex:title "Library" ; ex:description "Library access listed in the KDU student handbook FAQ." .
 ex:service_medical a ex:ReferralService ; ex:title "Medical Services" ; ex:description "Medical services listed in the KDU student handbook FAQ." .
-ex:service_sports a ex:ReferralService ; ex:title "Sports and Recreation" ; ex:description "Sports and recreation support listed in the KDU student handbook FAQ." .
-ex:service_language_lab a ex:ReferralService ; ex:title "Language Labs" ; ex:description "Language lab facilities listed in the KDU student handbook FAQ." .
+ex:service_sports a ex:SupportResource ; ex:title "Sports and Recreation" ; ex:description "Sports and recreation support listed in the KDU student handbook FAQ." .
+ex:service_language_lab a ex:SupportResource ; ex:title "Language Labs" ; ex:description "Language lab facilities listed in the KDU student handbook FAQ." .
 ex:service_contact a ex:ReferralService ; ex:title "KDU Contact and Admissions Information" ; ex:description "Use the official KDU website and Contact Us page for current contact details." ; ex:contact "https://kdu.ac.lk/" .
+
+### National helplines (Sri Lanka). These are NOT KDU services.
+
+ex:service_helpline_1926 a ex:ReferralService ; ex:title "National Mental Health Helpline" ; ex:contact "1926" ; ex:description "National helpline, not a KDU service." .
+ex:service_helpline_1333 a ex:ReferralService ; ex:title "CCCline" ; ex:contact "1333" ; ex:description "National helpline, not a KDU service." .
+ex:service_ambulance_1990 a ex:ReferralService ; ex:title "Suwa Seriya ambulance" ; ex:contact "1990" ; ex:description "National ambulance service, not a KDU service." ; ex:urgencyLevel "urgent" .

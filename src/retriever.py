@@ -34,6 +34,7 @@ def rank_chunks(
     top_k: int = TOP_K,
     concern_id: str | None = None,
     query_text: str = "",
+    boost_document_ids: set[str] | None = None,
 ) -> list[dict[str, object]]:
     """Return the highest cosine-similarity chunks, optionally filtered."""
     query_vector = np.asarray(query_embedding, dtype=np.float32)
@@ -74,10 +75,13 @@ def rank_chunks(
             keyword_scores[position] = matched / len(query_terms)
 
     ontology_boost = np.zeros(len(candidate_indices), dtype=np.float32)
-    if concern_id:
-        for position, chunk_index in enumerate(candidate_indices):
-            if concern_id in chunks[int(chunk_index)].get("concerns", []):
-                ontology_boost[position] = 0.12
+    boost_document_ids = boost_document_ids or set()
+    for position, chunk_index in enumerate(candidate_indices):
+        chunk = chunks[int(chunk_index)]
+        if concern_id and concern_id in chunk.get("concerns", []):
+            ontology_boost[position] += 0.12
+        if str(chunk.get("id", "")) in boost_document_ids:
+            ontology_boost[position] += 0.10
 
     scores = 0.75 * embedding_scores + 0.25 * keyword_scores + ontology_boost
     ranked_positions = np.argsort(-scores, kind="stable")[:top_k]
@@ -109,6 +113,7 @@ def search(
     query: str,
     top_k: int = TOP_K,
     concern_id: str | None = None,
+    boost_document_ids: set[str] | None = None,
 ) -> list[dict[str, object]]:
     """Embed a query and rank chunks from the saved index."""
     embeddings, chunks = load_index()
@@ -119,6 +124,7 @@ def search(
         top_k,
         concern_id,
         query_text=query,
+        boost_document_ids=boost_document_ids,
     )
 
 

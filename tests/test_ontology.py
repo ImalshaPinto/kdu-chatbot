@@ -10,6 +10,7 @@ from src.ontology import (
     EX,
     get_document_concerns,
     get_document_ids,
+    get_related_document_ids,
     load_ontology,
     requires_referral,
 )
@@ -88,6 +89,30 @@ def test_handbook_faq_topics_can_be_queried_for_pipeline_control() -> None:
     for concern_id in ("exam", "attendance", "resit", "exam_stress"):
         assert any(str(graph.value(concern, EX.concernId) or "") == concern_id for concern in graph.subjects(RDF.type, EX.StudentConcern))
         assert EX.AcademicConcern in set(graph.objects(EX[concern_id], RDF.type))
+
+
+def test_situations_map_to_the_right_concerns() -> None:
+    """Everyday wording matches concerns, and filler words match nothing."""
+    from src.ontology import map_concerns
+
+    graph = load_ontology()
+    cases = {
+        "I missed classes because I was ill and I'm worried about my exam.": {"attendance", "exam_stress"},
+        "I haven't attended for a while and haven't told the faculty.": {"attendance", "academic_performance"},
+        "I messed up a module and I can't stop worrying.": {"resit", "exam_stress"},
+        "What is the counsellor's room number?": set(),
+        "I have a problem with my results.": set(),
+    }
+    for query, expected in cases.items():
+        assert {match["concern_id"] for match in map_concerns(graph, query)} == expected, query
+    assert "grading" in get_related_document_ids(graph, ["degree_classes"])
+
+
+def test_crisis_concern_requires_referral() -> None:
+    """The crisis concern has an ontology requiresReferral relationship."""
+    graph = load_ontology()
+
+    assert requires_referral(graph, "crisis_referral")
 
 
 def test_properties_have_object_or_datatype_types() -> None:
